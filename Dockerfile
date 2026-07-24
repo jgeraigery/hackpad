@@ -1,4 +1,4 @@
-from ubuntu:14.04
+from ubuntu:26.04
 
 RUN apt-get -y update
 
